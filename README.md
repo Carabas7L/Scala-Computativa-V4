@@ -1,9 +1,9 @@
 # Scala Computativa V4 — canon déclaratif historique
 
 **Statut :** Étape historique de conception ; document Scala 4n.1.  
-**Repères documentaires :** 4 novembre 2026
+**Repères documentaires :** guide initial : 4 novembre 2026 ; référence lexicale et parcours : 28 novembre 2026
 
-[Carte des dépôts — commencer ici](https://github.com/Carabas7L/steadyfire.ai/blob/main/docs/CARTE_DES_DEPOTS.md) · [Lexique cœur V4.2](https://github.com/Carabas7L/steadyfire.ai/blob/main/lexique/Lexique_coeur_v4.2.0.md) · [Concordance des signes](https://github.com/Carabas7L/steadyfire.ai/blob/main/docs/CONCORDANCE.md)
+[Carte des dépôts — commencer ici](https://github.com/Carabas7L/steadyfire.ai/blob/main/docs/CARTE_DES_DEPOTS.md) · [Lexique cœur V5](https://github.com/Carabas7L/steadyfire.ai/blob/main/lexique/Lexique_coeur_v5.0.0.md) · [Concordance des signes](https://github.com/Carabas7L/steadyfire.ai/blob/main/docs/CONCORDANCE.md)
 
 ## Objet
 
@@ -16,7 +16,9 @@ Rassembler un lexique, des équations, des paramètres environnementaux et des r
 
 ## Parcours de lecture
 
-Lire le fichier comme une spécification historique et ses paramètres comme des hypothèses à examiner. « Scala V4 » et « Lexique V4.2 » désignent des objets différents ; le lexique V4.2 est la référence lexicale pour les nouveaux usages.
+Lire le fichier comme une spécification historique et ses paramètres comme des hypothèses à examiner. « Scala V4 » et « Lexique V5 » désignent des objets différents ; le lexique V5 est la référence lexicale pour les nouveaux usages.
+
+Pour préparer un usage scolaire de l’IA, commencer par [LAIA-DAIA et son extension d’usage](https://github.com/Carabas7L/LAIA-DAIA/blob/main/README.md#extension-dusage--préparation-appropriation-et-contrôle-humain-11-novembre-2026) : cadre de séance, commandes et contrôle humain. Le Lexique cœur V5 sert d’appui pour les termes ; sa lecture ne suffit pas à définir une séance.
 
 ## Limites
 
